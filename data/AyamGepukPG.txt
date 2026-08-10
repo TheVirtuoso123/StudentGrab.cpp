@@ -1,0 +1,7 @@
+301 Set A Nasi Ayam Bumbu, Timun, Kubis; 13.90
+302 Set B Nasi Ayam Bumbu, Tauhu, Tempe, Timun & Kubis; 14.90
+303 Set C Nasi Ayam Bumbu, Tauhu, Tempe, Timun & Kubis Goreng; 15.90
+304 Set D Nasi Ayam Bumbu, Tauhu, Tempe,Timun & Kubis Goreng, Pedal; 16.90
+305 Set Sate A Nasi, 4 pcs Sate Ayam Crispy Jogja, Tempe, Tauhu, Timun & Kubis; 14.90
+306 Set Sate B Nasi, 4 pcs Sate Ayam Crispy Jogja, Tempe, Tauhu, Timun & Kubis Goreng; 15.90
+307 Set Sate C Nasi, 4 pcs Sate Ayam Crispy Jogja, Tempe, Tauhu, Timun & Kubis Goreng, Pedal; 16.90

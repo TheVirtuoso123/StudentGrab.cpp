@@ -1,0 +1,18 @@
+201 Strawberry-Crispy Sundae; 5.00
+202 Peach Mi-Shake; 5.00
+203 Strawberry Mi-Shake; 5.00
+204 Boba Mi-Shake; 5.00
+205 Super Boba Sundae; 5.00
+206 O-Crispy Sundae; 5.00
+207 Passion Fruit Bubble Tea; 6.00
+208 Fresh Lemonade; 3.00
+209 Creamy Mango Boba; 7.00
+210 Classical Milk Tea M; 5.00
+211 Classical Milk Tea L; 6.50
+212 Toffee Hazelnut Milk Tea; 5.50
+213 Brown Sugar Bubble Tea; 5.50
+214 Strawberry Creamy Drink; 4.50
+215 O-Coco Milk Tea; 6.00
+216 Super-Tripple Milk Tea; 7.00
+217 Ice Cream Latte; 5.50
+218 Ice Cream Mocha; 5.50

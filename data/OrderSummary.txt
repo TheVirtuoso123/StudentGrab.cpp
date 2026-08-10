@@ -1,0 +1,21 @@
+
+ -   -  - -------| Order Summarize |------- -  -   -
+[=] Customer: Nazmi     [=] Student ID: 1234
+ >-< Zus Coffee >-< 
+  -> Item 1 :  Signature Spanish Latte
+  -> Item 2 :  Signature Spanish Latte
+  -> Item 3 :  Frappe Espresso
+ Total Prices: RM37.60 | Total Charges: RM6.00
+
+ >-< Mixue >-< 
+  -> Item 1 :  Toffee Hazelnut Milk Tea
+ Total Prices: RM5.50 | Total Charges: RM2.00
+
+ >-< Ayam Gepuk PG >-< 
+  -> Item 1 :  Set A Nasi Ayam Bumbu, Timun, Kubis
+[ Ayam Crispy | Sambal Biasa | Green Van Java ]
+ Total Prices: RM13.90 | Total Charges: RM2.50
+
+ Total Item(s): 5
+ <-> Grand Charges: RM10.50
+ <-> Grand Total: RM67.50
